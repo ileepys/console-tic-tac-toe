@@ -21,7 +21,6 @@ int main()
     {
         playermove(spaces, player);
 
-
         // check
         if (checkwinner(spaces, player, computer))
         {
